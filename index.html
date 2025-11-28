@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interior Design Lead Tracker - Bangalore</title>
+    <style>
+        :root {
+  /* Primitive Color Tokens */
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+
+  /* RGB versions for opacity control */
+  --color-brown-600-rgb: 94, 82, 64;
+  --color-teal-500-rgb: 33, 128, 141;
+  --color-slate-900-rgb: 19, 52, 59;
+  --color-slate-500-rgb: 98, 108, 113;
+  --color-red-500-rgb: 192, 21, 47;
+  --color-red-400-rgb: 255, 84, 89;
+  --color-orange-500-rgb: 168, 75, 47;
+  --color-orange-400-rgb: 230, 129, 97;
+
+  /* Background color tokens (Light Mode) */
+  --color-bg-1: rgba(59, 130, 246, 0.08);
+  --color-bg-2: rgba(245, 158, 11, 0.08);
+  --color-bg-3: rgba(34, 197, 94, 0.08);
+  --color-bg-4: rgba(239, 68, 68, 0.08);
+  --color-bg-5: rgba(147, 51, 234, 0.08);
+  --color-bg-6: rgba(249, 115, 22, 0.08);
+  --color-bg-7: rgba(236, 72, 153, 0.08);
+  --color-bg-8: rgba(6, 182, 212, 0.08);
+
+  /* Semantic Color Tokens (Light Mode) */
+  --color-background: var(--color-cream-50);
+  --color-surface: var(--color-cream-100);
+  --color-text: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-500);
+  --color-primary: var(--color-teal-500);
+  --color-primary-hover: var(--color-teal-600);
+  --color-primary-active: var(--color-teal-700);
+  --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
+  --color-border: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-btn-primary-text: var(--color-cream-50);
+  --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-error: var(--color-red-500);
+  --color-success: var(--color-teal-500);
+  --color-warning: var(--color-orange-500);
+  --color-info: var(--color-slate-500);
+  --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
+  --color-select-caret: rgba(var(--color-slate-900-rgb), 0.8);
+
+  --focus-ring: 0 0 0 3px var(--color-focus-ring);
+  --focus-outline: 2px solid var(--color-primary);
+  --status-bg-opacity: 0.15;
+  --status-border-opacity: 0.25;
+
+  --color-success-rgb: 33, 128, 141;
+  --color-error-rgb: 192, 21, 47;
+  --color-warning-rgb: 168, 75, 47;
+  --color-info-rgb: 98, 108, 113;
+
+  /* Typography */
+  --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+
+  /* Spacing */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+
+  /* Animation */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-gray-400-rgb: 119, 124, 124;
+    --color-teal-300-rgb: 50, 184, 198;
+    --color-gray-300-rgb: 167, 169, 169;
+    --color-gray-200-rgb: 245, 245, 245;
+
+    --color-bg-1: rgba(29, 78, 216, 0.15);
+    --color-bg-2: rgba(180, 83, 9, 0.15);
+    --color-bg-3: rgba(21, 128, 61, 0.15);
+    --color-bg-4: rgba(185, 28, 28, 0.15);
+    --color-bg-5: rgba(107, 33, 168, 0.15);
+    --color-bg-6: rgba(194, 65, 12, 0.15);
+    --color-bg-7: rgba(190, 24, 93, 0.15);
+    --color-bg-8: rgba(8, 145, 178, 0.15);
+
+    --color-background: var(--color-charcoal-700);
+    --color-surface: var(--color-charcoal-800);
+    --color-text: var(--color-gray-200);
+    --color-text-secondary: rgba(var(--color-gray-300-rgb), 0.7);
+    --color-primary: var(--color-teal-300);
+    --color-primary-hover: var(--color-teal-400);
+    --color-primary-active: var(--color-teal-800);
+    --color-secondary: rgba(var(--color-gray-400-rgb), 0.15);
+    --color-secondary-hover: rgba(var(--color-gray-400-rgb), 0.25);
+    --color-secondary-active: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-border: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-error: var(--color-red-400);
+    --color-success: var(--color-teal-300);
+    --color-warning: var(--color-orange-400);
+    --color-info: var(--color-gray-300);
+    --color-focus-ring: rgba(var(--color-teal-300-rgb), 0.4);
+    --color-btn-primary-text: var(--color-slate-900);
+    --color-card-border: rgba(var(--color-gray-400-rgb), 0.2);
+    --color-card-border-inner: rgba(var(--color-gray-400-rgb), 0.15);
+
+    --color-success-rgb: var(--color-teal-300-rgb);
+    --color-error-rgb: var(--color-red-400-rgb);
+    --color-warning-rgb: var(--color-orange-400-rgb);
+    --color-info-rgb: var(--color-gray-300-rgb);
+  }
+}
+
+@font-face {
+  font-family: 'FKGroteskNeue';
+  src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2') format('woff2');
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  line-height: var(--line-height-normal);
+  font-size: var(--font-size-base);
+}
+
+.app-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--space-16);
+}
+
+.header {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-24);
+  margin-bottom: var(--space-24);
+  box-shadow: var(--shadow-sm);
+}
+
+.header h1 {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-8);
+}
+
+.header p {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+  margin: 0;
+}
+
+.tabs {
+  display: flex;
+  gap: var(--space-8);
+  margin-bottom: var(--space-24);
+  overflow-x: auto;
+  padding-bottom: var(--space-8);
+}
+
+.tab {
+  padding: var(--space-12) var(--space-20);
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-base);
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+  white-space: nowrap;
+  transition: all var(--duration-fast) var(--ease-standard);
+}
+
+.tab:hover {
+  background: var(--color-secondary);
+}
+
+.tab.active {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  border-color: var(--color-primary);
+}
+
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+.section-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-16);
+  color: var(--color-text);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-20);
+  margin-bottom: var(--space-16);
+  box-shadow: var(--shadow-sm);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-16);
+  margin-bottom: var(--space-24);
+}
+
+.badge {
+  display: inline-block;
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+}
+
+.badge-urgent {
+  background: rgba(var(--color-error-rgb), 0.15);
+  color: var(--color-error);
+  border: 1px solid rgba(var(--color-error-rgb), 0.25);
+}
+
+.badge-hot {
+  background: rgba(var(--color-warning-rgb), 0.15);
+  color: var(--color-warning);
+  border: 1px solid rgba(var(--color-warning-rgb), 0.25);
+}
+
+.badge-warm {
+  background: rgba(var(--color-success-rgb), 0.15);
+  color: var(--color-success);
+  border: 1px solid rgba(var(--color-success-rgb), 0.25);
+}
+
+.badge-high {
+  background: var(--color-bg-3);
+  color: var(--color-success);
+}
+
+.badge-medium {
+  background: var(--color-bg-2);
+  color: var(--color-warning);
+}
+
+.badge-low {
+  background: var(--color-bg-4);
+  color: var(--color-error);
+}
+
+.btn {
+  display: inline-block;
+  padding: var(--space-8) var(--space-16);
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  border: none;
+  border-radius: var(--radius-base);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background var(--duration-fast) var(--ease-standard);
+}
+
+.btn:hover {
+  background: var(--color-primary-hover);
+}
+
+.btn-secondary {
+  background: var(--color-secondary);
+  color: var(--color-text);
+}
+
+.btn-secondary:hover {
+  background: var(--color-secondary-hover);
+}
+
+.btn-small {
+  padding: var(--space-4) var(--space-12);
+  font-size: var(--font-size-xs);
+}
+
+.project-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-20);
+  position: relative;
+}
+
+.project-header {
+  margin-bottom: var(--space-12);
+}
+
+.project-name {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-4);
+}
+
+.project-builder {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.project-details {
+  margin: var(--space-12) 0;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-8) 0;
+  border-bottom: 1px solid var(--color-card-border-inner);
+  font-size: var(--font-size-sm);
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+.detail-value {
+  color: var(--color-text);
+  text-align: right;
+  font-weight: var(--font-weight-medium);
+}
+
+.action-buttons {
+  display: flex;
+  gap: var(--space-8);
+  margin-top: var(--space-16);
+}
+
+.table-container {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-card-border);
+  background: var(--color-surface);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: var(--color-secondary);
+}
+
+th {
+  padding: var(--space-12) var(--space-16);
+  text-align: left;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-card-border-inner);
+}
+
+td {
+  padding: var(--space-12) var(--space-16);
+  font-size: var(--font-size-sm);
+  border-bottom: 1px solid var(--color-card-border-inner);
+}
+
+tbody tr:hover {
+  background: var(--color-secondary);
+}
+
+.template-card {
+  background: var(--color-bg-1);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-20);
+  margin-bottom: var(--space-16);
+}
+
+.template-title {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-12);
+  color: var(--color-text);
+}
+
+.template-text {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-base);
+  padding: var(--space-16);
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+  margin-bottom: var(--space-12);
+  color: var(--color-text);
+}
+
+.copy-btn {
+  width: 100%;
+}
+
+.schedule-item {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-16);
+  margin-bottom: var(--space-12);
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+}
+
+.schedule-time {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  padding: var(--space-8) var(--space-12);
+  border-radius: var(--radius-base);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  min-width: 80px;
+  text-align: center;
+}
+
+.schedule-content {
+  flex: 1;
+}
+
+.schedule-platform {
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-4);
+  color: var(--color-text);
+}
+
+.schedule-action {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.keyword-section {
+  background: var(--color-bg-2);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-20);
+  margin-bottom: var(--space-16);
+}
+
+.keyword-section h3 {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-12);
+  color: var(--color-text);
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.keyword-tag {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-standard);
+}
+
+.keyword-tag:hover {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  border-color: var(--color-primary);
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-16);
+}
+
+.pricing-card {
+  background: var(--color-surface);
+  border: 2px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-24);
+  text-align: center;
+}
+
+.pricing-type {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-8);
+  color: var(--color-text);
+}
+
+.pricing-size {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--space-16);
+}
+
+.pricing-budget {
+  margin: var(--space-12) 0;
+}
+
+.pricing-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  font-weight: var(--font-weight-semibold);
+}
+
+.pricing-value {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  margin-top: var(--space-4);
+}
+
+.social-group-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-16);
+  margin-bottom: var(--space-12);
+}
+
+.group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: var(--space-12);
+}
+
+.group-name {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+}
+
+.group-info {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-8);
+}
+
+.group-actions {
+  display: flex;
+  gap: var(--space-8);
+  margin-top: var(--space-12);
+}
+
+@media (max-width: 768px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+  
+  .schedule-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.status-indicator {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: var(--space-8);
+}
+
+.status-hot {
+  background: var(--color-error);
+}
+
+.status-warm {
+  background: var(--color-warning);
+}
+
+.status-cool {
+  background: var(--color-success);
+}
+
+.pipeline-form {
+  background: var(--color-bg-3);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-20);
+  margin-bottom: var(--space-24);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-12);
+  margin-bottom: var(--space-16);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  margin-bottom: var(--space-4);
+  color: var(--color-text);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: var(--space-8) var(--space-12);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-base);
+  font-size: var(--font-size-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: var(--focus-outline);
+  border-color: var(--color-primary);
+}
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <h1>🏠 Interior Design Lead Tracker</h1>
+            <p>Bangalore Client Acquisition Dashboard - Track, Monitor &amp; Convert Leads</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" onclick="switchTab('fresh-leads')">🔥 Fresh Leads</button>
+            <button class="tab" onclick="switchTab('social-groups')">👥 Social Groups</button>
+            <button class="tab" onclick="switchTab('daily-schedule')">📅 Daily Schedule</button>
+            <button class="tab" onclick="switchTab('templates')">💬 Templates</button>
+            <button class="tab" onclick="switchTab('keywords')">🔍 Keywords</button>
+            <button class="tab" onclick="switchTab('pipeline')">📊 Pipeline Tracker</button>
+            <button class="tab" onclick="switchTab('pricing')">💰 Pricing Reference</button>
+        </div>
+
+        <!-- Tab 1: Fresh Leads & Projects -->
+        <div id="fresh-leads" class="tab-content active">
+            <h2 class="section-title">Fresh Leads &amp; Projects - November 2025</h2>
+            <div class="card-grid" id="leads-container"></div>
+        </div>
+
+        <!-- Tab 2: Social Media Groups -->
+        <div id="social-groups" class="tab-content">
+            <h2 class="section-title">Social Media Groups to Join &amp; Monitor</h2>
+            
+            <h3 style="margin: 24px 0 16px; font-size: 18px;">📘 Facebook Groups</h3>
+            <div id="facebook-groups-container"></div>
+            
+            <h3 style="margin: 24px 0 16px; font-size: 18px;">📱 Instagram Hashtags</h3>
+            <div class="keyword-section">
+                <h3>Top Hashtags for Client Discovery</h3>
+                <div class="keyword-list" id="instagram-hashtags"></div>
+            </div>
+            
+            <h3 style="margin: 24px 0 16px; font-size: 18px;">💬 Reddit Communities</h3>
+            <div id="reddit-groups-container"></div>
+        </div>
+
+        <!-- Tab 3: Daily Monitoring Schedule -->
+        <div id="daily-schedule" class="tab-content">
+            <h2 class="section-title">Daily Monitoring &amp; Posting Schedule</h2>
+            <p style="color: var(--color-text-secondary); margin-bottom: 24px;">Follow this schedule to maximize visibility and engagement across all platforms.</p>
+            <div id="schedule-container"></div>
+        </div>
+
+        <!-- Tab 4: Outreach Templates -->
+        <div id="templates" class="tab-content">
+            <h2 class="section-title">Ready-to-Use Outreach Templates</h2>
+            <p style="color: var(--color-text-secondary); margin-bottom: 24px;">Click "Copy" to copy any template to your clipboard.</p>
+            <div id="templates-container"></div>
+        </div>
+
+        <!-- Tab 5: Keywords & Hashtags -->
+        <div id="keywords" class="tab-content">
+            <h2 class="section-title">Search Keywords &amp; Hashtags</h2>
+            <p style="color: var(--color-text-secondary); margin-bottom: 24px;">Use these keywords to find potential clients on each platform.</p>
+            
+            <div class="keyword-section">
+                <h3>📘 Facebook Search Phrases</h3>
+                <div class="keyword-list" id="facebook-keywords"></div>
+            </div>
+            
+            <div class="keyword-section">
+                <h3>📱 Instagram Hashtags</h3>
+                <div class="keyword-list" id="instagram-keywords"></div>
+            </div>
+            
+            <div class="keyword-section">
+                <h3>💬 Reddit Search Terms</h3>
+                <div class="keyword-list" id="reddit-keywords"></div>
+            </div>
+        </div>
+
+        <!-- Tab 6: Pipeline Tracker -->
+        <div id="pipeline" class="tab-content">
+            <h2 class="section-title">Project Pipeline Tracker</h2>
+            <p style="color: var(--color-text-secondary); margin-bottom: 24px;">Track all your leads from discovery to conversion.</p>
+            
+            <div class="pipeline-form">
+                <h3 style="margin-bottom: 16px; font-size: 16px;">Add New Lead</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Date Found</label>
+                        <input type="date" id="lead-date">
+                    </div>
+                    <div class="form-group">
+                        <label>Project/Person Name</label>
+                        <input type="text" id="lead-name" placeholder="Enter name">
+                    </div>
+                    <div class="form-group">
+                        <label>Platform</label>
+                        <select id="lead-platform">
+                            <option>Facebook</option>
+                            <option>Instagram</option>
+                            <option>LinkedIn</option>
+                            <option>Reddit</option>
+                            <option>Direct</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Stage</label>
+                        <select id="lead-stage">
+                            <option>Discovery</option>
+                            <option>Contacted</option>
+                            <option>Responded</option>
+                            <option>Consultation</option>
+                            <option>Proposal</option>
+                            <option>Negotiation</option>
+                            <option>Converted</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Property Type</label>
+                        <select id="lead-property">
+                            <option>2 BHK</option>
+                            <option>3 BHK</option>
+                            <option>4 BHK</option>
+                            <option>Villa</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Budget Estimate</label>
+                        <input type="text" id="lead-budget" placeholder="₹3.5L">
+                    </div>
+                    <div class="form-group">
+                        <label>Location</label>
+                        <input type="text" id="lead-location" placeholder="Whitefield">
+                    </div>
+                    <div class="form-group">
+                        <label>Next Action Date</label>
+                        <input type="date" id="lead-next-action">
+                    </div>
+                </div>
+                <div class="form-group" style="margin-bottom: 16px;">
+                    <label>Notes</label>
+                    <textarea id="lead-notes" rows="2" placeholder="Add notes about this lead..."></textarea>
+                </div>
+                <button class="btn" onclick="addLead()">Add Lead to Pipeline</button>
+            </div>
+            
+            <div class="table-container">
+                <table id="pipeline-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Name</th>
+                            <th>Platform</th>
+                            <th>Stage</th>
+                            <th>Property</th>
+                            <th>Budget</th>
+                            <th>Location</th>
+                            <th>Next Action</th>
+                            <th>Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody id="pipeline-body">
+                        <tr>
+                            <td colspan="9" style="text-align: center; color: var(--color-text-secondary); padding: 32px;">No leads yet. Add your first lead above!</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Tab 7: Pricing Reference -->
+        <div id="pricing" class="tab-content">
+            <h2 class="section-title">Budget &amp; Pricing Reference</h2>
+            <p style="color: var(--color-text-secondary); margin-bottom: 24px;">Standard pricing ranges to help you quote clients confidently.</p>
+            <div class="pricing-grid" id="pricing-container"></div>
+        </div>
+    </div>
+
+    <script>
+        // Data
+        const freshLeads = [
+            {
+                project_name: "Prestige Evergreen",
+                builder: "Prestige Group",
+                location: "Whitefield, East Bangalore",
+                property_type: "2, 3, 3+Study, 4 BHK Apartments",
+                size_range: "650-2500 sqft",
+                possession_date: "Dec 31, 2029",
+                launch_date: "Nov 28, 2025",
+                urgency: "LAUNCH TODAY",
+                price_range: "₹1.1 Cr onwards",
+                target_clients: "300-400 (phase 1)",
+                action: "Attend launch event, collect buyer contacts",
+                contact: "www.prestigesevergreen.info",
+                status: "hot"
+            },
+            {
+                project_name: "Godrej Woods",
+                builder: "Godrej Properties",
+                location: "Thanisandra, North Bangalore",
+                property_type: "2, 3 BHK Apartments",
+                size_range: "1186-1876 sqft",
+                possession_date: "Dec 2029",
+                launch_date: "Nov-Dec 2025",
+                urgency: "PRE-LAUNCH NOW",
+                price_range: "₹1.62 Cr onwards",
+                target_clients: "200-250",
+                action: "Pre-launch bookings open, submit EOI",
+                contact: "www.godrejwoods.live",
+                status: "hot"
+            },
+            {
+                project_name: "Sobha Royal Pavilion",
+                builder: "Sobha Limited",
+                location: "Sarjapur Road, East Bangalore",
+                property_type: "2, 3, 4 BHK Apartments",
+                size_range: "1300-2232 sqft",
+                possession_date: "March 2026",
+                launch_date: "Already launched",
+                urgency: "POSSESSION SOON",
+                price_range: "₹1.18 Cr onwards",
+                target_clients: "100-150 (ready to move)",
+                action: "Contact existing buyers for interiors",
+                contact: "www.sobha.com",
+                status: "warm"
+            },
+            {
+                project_name: "Century Silicon City",
+                builder: "Century Infra",
+                location: "Marathahalli, East Bangalore",
+                property_type: "2, 3, 4 BHK Apartments",
+                size_range: "Varies",
+                possession_date: "Dec 2029",
+                launch_date: "Nov 1, 2025",
+                urgency: "JUST LAUNCHED",
+                price_range: "₹2.16 Cr - ₹4.85 Cr",
+                target_clients: "150-200",
+                action: "Contact sales office for buyer leads",
+                contact: "Century Infra",
+                status: "hot"
+            }
+        ];
+
+        const facebookGroups = [
+            {
+                name: "Bangalore Interior Designers",
+                purpose: "Direct designer-client matching",
+                activity: "High",
+                link: "https://www.facebook.com/groups/296443261217842/",
+                best_time: "6-10 PM IST",
+                action: "Post portfolio, answer queries"
+            },
+            {
+                name: "INTERIOR DESIGNER BANGALORE",
+                purpose: "Designers + clients connect",
+                activity: "Very High",
+                link: "https://www.facebook.com/groups/453407632774005/",
+                best_time: "7-9 PM IST",
+                action: "Monitor for client posts, comment professionally"
+            },
+            {
+                name: "House & Apartment Owners Bangalore",
+                purpose: "New homeowners seeking services",
+                activity: "High",
+                link: "https://www.facebook.com/groups/782934979736008/",
+                best_time: "6-8 PM IST",
+                action: "Engage in home-related discussions"
+            },
+            {
+                name: "Flat and Flatmates Bangalore",
+                purpose: "People moving to new flats",
+                activity: "Medium-High",
+                link: "https://www.facebook.com/groups/1245133875886821/",
+                best_time: "7-10 PM IST",
+                action: "Find people in new homes needing interiors"
+            }
+        ];
+
+        const instagramHashtags = [
+            "#BangaloreInteriors",
+            "#InteriorDesignBangalore",
+            "#BangaloreHomeInteriors",
+            "#NewHomeBangalore",
+            "#3BHKInteriors",
+            "#2BHKInteriors",
+            "#ModularInteriorsBangalore",
+            "#BangaloreApartment",
+            "#HomzinteriorBangalore"
+        ];
+
+        const redditGroups = [
+            {
+                name: "r/bangalore",
+                purpose: "Bangalore locals, very relevant",
+                activity: "High",
+                link: "https://www.reddit.com/r/bangalore",
+                best_time: "Evenings & weekends",
+                action: "Answer interior questions, offer help"
+            },
+            {
+                name: "r/indianrealestate",
+                purpose: "People buying/investing in property",
+                activity: "High",
+                link: "https://www.reddit.com/r/indianrealestate",
+                best_time: "Weekends",
+                action: "Help new flat buyers with interior advice"
+            }
+        ];
+
+        const dailySchedule = [
+            { time: "6:30 AM", platform: "LinkedIn", action: "Post article about new homeowner interior checklist", keywords: "new flat Bangalore, interior design tips" },
+            { time: "8:30 AM", platform: "Facebook Groups", action: "Comment on overnight posts, offer help", keywords: "Search: need interior, looking for designer" },
+            { time: "1:00 PM", platform: "Instagram", action: "Post reel showing before/after or design tips", keywords: "Use 3-4 hashtags from hashtag list" },
+            { time: "3:30 PM", platform: "Reddit", action: "Scan r/bangalore and r/indianrealestate for design questions", keywords: "interior designer, new flat, Bangalore" },
+            { time: "5:30 PM", platform: "Facebook Groups", action: "Respond to client inquiries from day", keywords: "Check notifications from previous posts" },
+            { time: "7:30 PM", platform: "Facebook Groups", action: "Post in active groups", keywords: "Fresh portfolio post or case study" },
+            { time: "9:00 PM", platform: "LinkedIn", action: "Engage with interior/architecture content", keywords: "Like, comment on industry posts" }
+        ];
+
+        const templates = [
+            {
+                title: "Cold DM to Someone Looking for Interior Designer",
+                text: "Hi! I saw your post about needing an interior designer for your new flat. I'm a professional interior designer based in Bangalore with experience in residential projects. I'd love to discuss your space and share some ideas. Would you be open to a quick 15-min call to understand your vision? No obligation!"
+            },
+            {
+                title: "DM to Recent Possession/Under Construction Buyers",
+                text: "Congrats on your new [2/3/4 BHK]! I specialize in helping new homeowners transform their spaces efficiently. From concept to execution, I can handle everything. I offer flexible packages starting from ₹3.5L for 2BHK. Would love to help make your space exactly how you want it. Free consultation available!"
+            },
+            {
+                title: "Comment on Public Post (Professional Tone)",
+                text: "Great question! Interior design for [project type] in Bangalore depends on your style and budget. I usually recommend [1-2 specific suggestions]. Happy to share more detailed ideas if you'd like to chat. DM me anytime!"
+            },
+            {
+                title: "Comment to Start Conversation",
+                text: "Love this space! This is exactly the vibe [person's taste] should aim for in a [2/3BHK]. If you want help pulling off this look in your flat, I'm here. Designing modern interiors is my specialty 👍"
+            },
+            {
+                title: "Email to Builder Sales Office",
+                text: "Subject: Interior Design Partnership for [Project Name] Buyers\n\nDear [Sales Manager],\n\nI'm reaching out as an interior designer offering specialized packages for [Project Name] flat buyers. I'd like to partner with you to offer an exclusive interior design package to your buyers at the time of handover.\n\nI can help buyers maximize their space, meet their timeline, and stay within budget. Your buyers would receive [discount/exclusive offer].\n\nWould you be open to a discussion? I'm happy to visit the sales office or arrange a call.\n\nBest regards,\n[Your Name]\n[Phone]\n[Email]"
+            }
+        ];
+
+        const facebookKeywords = [
+            "need interior designer 2bhk Bangalore",
+            "just got possession Bangalore interiors",
+            "3bhk flat interior designer",
+            "looking for interior designer Bangalore",
+            "new flat Bangalore interior work",
+            "affordable interior designer",
+            "interior designer required urgent"
+        ];
+
+        const redditKeywords = [
+            "interior designer Bangalore recommendation",
+            "new flat Bangalore interiors",
+            "bought apartment Bangalore interior help"
+        ];
+
+        const pricingData = [
+            {
+                property_type: "2 BHK Apartment",
+                size: "800-1200 sqft",
+                budget_low: "₹2.5-3.5L",
+                budget_mid: "₹3.5-5L",
+                budget_high: "₹5-8L",
+                timeline: "4-6 weeks"
+            },
+            {
+                property_type: "3 BHK Apartment",
+                size: "1200-1600 sqft",
+                budget_low: "₹4-5.5L",
+                budget_mid: "₹5.5-8L",
+                budget_high: "₹8-12L",
+                timeline: "6-8 weeks"
+            },
+            {
+                property_type: "4 BHK Apartment",
+                size: "1600-2200 sqft",
+                budget_low: "₹6-7.5L",
+                budget_mid: "₹7.5-11L",
+                budget_high: "₹11-15L",
+                timeline: "8-10 weeks"
+            },
+            {
+                property_type: "Villa",
+                size: "2000-3500 sqft",
+                budget_low: "₹15-20L",
+                budget_mid: "₹20-30L",
+                budget_high: "₹30-50L",
+                timeline: "10-16 weeks"
+            }
+        ];
+
+        // Store pipeline leads in memory
+        let pipelineLeads = [];
+
+        // Tab switching
+        function switchTab(tabId) {
+            // Update tab buttons
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Update tab content
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+        }
+
+        // Render fresh leads
+        function renderFreshLeads() {
+            const container = document.getElementById('leads-container');
+            container.innerHTML = freshLeads.map(lead => `
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-name">${lead.project_name}</div>
+                        <div class="project-builder">${lead.builder}</div>
+                    </div>
+                    <div style="margin: 12px 0;">
+                        <span class="badge badge-urgent">${lead.urgency}</span>
+                        <span class="badge badge-${lead.status}">${lead.status.toUpperCase()}</span>
+                    </div>
+                    <div class="project-details">
+                        <div class="detail-row">
+                            <span class="detail-label">Location</span>
+                            <span class="detail-value">${lead.location}</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Property Type</span>
+                            <span class="detail-value">${lead.property_type}</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Size Range</span>
+                            <span class="detail-value">${lead.size_range}</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Price Range</span>
+                            <span class="detail-value">${lead.price_range}</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Possession</span>
+                            <span class="detail-value">${lead.possession_date}</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Target Clients</span>
+                            <span class="detail-value">${lead.target_clients}</span>
+                        </div>
+                    </div>
+                    <div style="margin: 16px 0; padding: 12px; background: var(--color-bg-1); border-radius: var(--radius-base); font-size: var(--font-size-sm);">
+                        <strong>Action:</strong> ${lead.action}
+                    </div>
+                    <div class="action-buttons">
+                        <a href="https://${lead.contact}" target="_blank" class="btn">Visit Website</a>
+                        <button class="btn btn-secondary" onclick="copyText('${lead.contact}')">Copy URL</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Render Facebook groups
+        function renderFacebookGroups() {
+            const container = document.getElementById('facebook-groups-container');
+            container.innerHTML = facebookGroups.map(group => `
+                <div class="social-group-card">
+                    <div class="group-header">
+                        <div>
+                            <div class="group-name">${group.name}</div>
+                            <div class="group-info">${group.purpose}</div>
+                        </div>
+                        <span class="badge badge-${group.activity === 'High' || group.activity === 'Very High' ? 'high' : group.activity === 'Medium-High' ? 'medium' : 'low'}">${group.activity}</span>
+                    </div>
+                    <div class="group-info"><strong>Best Time:</strong> ${group.best_time}</div>
+                    <div class="group-info"><strong>Action:</strong> ${group.action}</div>
+                    <div class="group-actions">
+                        <a href="${group.link}" target="_blank" class="btn btn-small">Join Group</a>
+                        <button class="btn btn-secondary btn-small" onclick="copyText('${group.link}')">Copy Link</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Render Instagram hashtags
+        function renderInstagramHashtags() {
+            const container = document.getElementById('instagram-hashtags');
+            container.innerHTML = instagramHashtags.map(tag => 
+                `<span class="keyword-tag" onclick="copyText('${tag}')">${tag}</span>`
+            ).join('');
+        }
+
+        // Render Reddit groups
+        function renderRedditGroups() {
+            const container = document.getElementById('reddit-groups-container');
+            container.innerHTML = redditGroups.map(group => `
+                <div class="social-group-card">
+                    <div class="group-header">
+                        <div>
+                            <div class="group-name">${group.name}</div>
+                            <div class="group-info">${group.purpose}</div>
+                        </div>
+                        <span class="badge badge-${group.activity === 'High' ? 'high' : 'medium'}">${group.activity}</span>
+                    </div>
+                    <div class="group-info"><strong>Best Time:</strong> ${group.best_time}</div>
+                    <div class="group-info"><strong>Action:</strong> ${group.action}</div>
+                    <div class="group-actions">
+                        <a href="${group.link}" target="_blank" class="btn btn-small">Visit Subreddit</a>
+                        <button class="btn btn-secondary btn-small" onclick="copyText('${group.link}')">Copy Link</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Render daily schedule
+        function renderDailySchedule() {
+            const container = document.getElementById('schedule-container');
+            container.innerHTML = dailySchedule.map(item => `
+                <div class="schedule-item">
+                    <div class="schedule-time">${item.time}</div>
+                    <div class="schedule-content">
+                        <div class="schedule-platform">${item.platform}</div>
+                        <div class="schedule-action">${item.action}</div>
+                        <div class="schedule-action" style="font-style: italic; margin-top: 4px;">Keywords: ${item.keywords}</div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Render templates
+        function renderTemplates() {
+            const container = document.getElementById('templates-container');
+            container.innerHTML = templates.map((template, index) => `
+                <div class="template-card">
+                    <div class="template-title">${template.title}</div>
+                    <div class="template-text">${template.text.replace(/\n/g, '<br>')}</div>
+                    <button class="btn copy-btn" onclick="copyText(\`${template.text.replace(/`/g, '\\`')}\`)">📋 Copy Template</button>
+                </div>
+            `).join('');
+        }
+
+        // Render keywords
+        function renderKeywords() {
+            const fbContainer = document.getElementById('facebook-keywords');
+            fbContainer.innerHTML = facebookKeywords.map(keyword => 
+                `<span class="keyword-tag" onclick="copyText('${keyword}')">${keyword}</span>`
+            ).join('');
+
+            const igContainer = document.getElementById('instagram-keywords');
+            igContainer.innerHTML = instagramHashtags.map(tag => 
+                `<span class="keyword-tag" onclick="copyText('${tag}')">${tag}</span>`
+            ).join('');
+
+            const redditContainer = document.getElementById('reddit-keywords');
+            redditContainer.innerHTML = redditKeywords.map(keyword => 
+                `<span class="keyword-tag" onclick="copyText('${keyword}')">${keyword}</span>`
+            ).join('');
+        }
+
+        // Render pricing
+        function renderPricing() {
+            const container = document.getElementById('pricing-container');
+            container.innerHTML = pricingData.map(price => `
+                <div class="pricing-card">
+                    <div class="pricing-type">${price.property_type}</div>
+                    <div class="pricing-size">${price.size}</div>
+                    <div class="pricing-budget">
+                        <div class="pricing-label">Budget Low</div>
+                        <div class="pricing-value">${price.budget_low}</div>
+                    </div>
+                    <div class="pricing-budget">
+                        <div class="pricing-label">Budget Mid</div>
+                        <div class="pricing-value">${price.budget_mid}</div>
+                    </div>
+                    <div class="pricing-budget">
+                        <div class="pricing-label">Budget High</div>
+                        <div class="pricing-value">${price.budget_high}</div>
+                    </div>
+                    <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--color-card-border);">
+                        <div class="pricing-label">Timeline</div>
+                        <div style="font-size: var(--font-size-base); font-weight: var(--font-weight-semibold); margin-top: 4px;">${price.timeline}</div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Add lead to pipeline
+        function addLead() {
+            const lead = {
+                date: document.getElementById('lead-date').value || new Date().toISOString().split('T')[0],
+                name: document.getElementById('lead-name').value,
+                platform: document.getElementById('lead-platform').value,
+                stage: document.getElementById('lead-stage').value,
+                property: document.getElementById('lead-property').value,
+                budget: document.getElementById('lead-budget').value,
+                location: document.getElementById('lead-location').value,
+                nextAction: document.getElementById('lead-next-action').value,
+                notes: document.getElementById('lead-notes').value
+            };
+
+            if (!lead.name) {
+                alert('Please enter a project/person name');
+                return;
+            }
+
+            pipelineLeads.push(lead);
+            renderPipeline();
+            
+            // Clear form
+            document.getElementById('lead-name').value = '';
+            document.getElementById('lead-budget').value = '';
+            document.getElementById('lead-location').value = '';
+            document.getElementById('lead-notes').value = '';
+            document.getElementById('lead-date').value = '';
+            document.getElementById('lead-next-action').value = '';
+        }
+
+        // Render pipeline
+        function renderPipeline() {
+            const tbody = document.getElementById('pipeline-body');
+            if (pipelineLeads.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="9" style="text-align: center; color: var(--color-text-secondary); padding: 32px;">No leads yet. Add your first lead above!</td></tr>';
+                return;
+            }
+
+            tbody.innerHTML = pipelineLeads.map((lead, index) => `
+                <tr>
+                    <td>${lead.date}</td>
+                    <td><strong>${lead.name}</strong></td>
+                    <td>${lead.platform}</td>
+                    <td><span class="badge badge-warm">${lead.stage}</span></td>
+                    <td>${lead.property}</td>
+                    <td>${lead.budget}</td>
+                    <td>${lead.location}</td>
+                    <td>${lead.nextAction || '-'}</td>
+                    <td style="max-width: 200px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${lead.notes || '-'}</td>
+                </tr>
+            `).join('');
+        }
+
+        // Copy text to clipboard
+        function copyText(text) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+            
+            // Show feedback
+            const btn = event.target;
+            const originalText = btn.textContent;
+            btn.textContent = '✓ Copied!';
+            btn.style.background = 'var(--color-success)';
+            setTimeout(() => {
+                btn.textContent = originalText;
+                btn.style.background = '';
+            }, 2000);
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            renderFreshLeads();
+            renderFacebookGroups();
+            renderInstagramHashtags();
+            renderRedditGroups();
+            renderDailySchedule();
+            renderTemplates();
+            renderKeywords();
+            renderPricing();
+            renderPipeline();
+        });
+    </script>
+</body>
+</html>
